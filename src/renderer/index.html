@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src *;"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VideoUp</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="launcher">
+        <div class="launcher__drag"></div>
+        <div class="launcher__brand">
+          <div class="launcher__logo">
+            <img class="launcher__logo-image" src="../../assets/videoup.png" alt="Logo de VideoUp" />
+          </div>
+          <div>
+            <p class="launcher__eyebrow">Launcher de reproduccion</p>
+            <h1>VideoUp</h1>
+          </div>
+        </div>
+
+        <form id="addressForm" class="launcher__form">
+          <input
+            id="addressInput"
+            type="text"
+            spellcheck="false"
+            autocomplete="off"
+            placeholder="Pega una URL para abrirla en el reproductor"
+          />
+          <button id="openButton" type="submit">Abrir</button>
+        </form>
+
+        <div class="launcher__services">
+          <button class="service-chip" type="button" data-url="https://www.netflix.com/browse">Netflix</button>
+          <button class="service-chip" type="button" data-url="https://play.max.com/">Max</button>
+          <button class="service-chip" type="button" data-url="https://www.disneyplus.com/home">Disney+</button>
+          <button class="service-chip" type="button" data-url="https://www.youtube.com/">YouTube</button>
+        </div>
+
+        <div class="launcher__options">
+          <label class="switch">
+            <input id="alwaysOnTopToggle" type="checkbox" />
+            <span>Siempre visible</span>
+          </label>
+          <label class="switch">
+            <input id="borderlessToggle" type="checkbox" />
+            <span>Sin bordes</span>
+          </label>
+          <button id="resetDrmButton" class="ghost-button" type="button">Reiniciar DRM</button>
+        </div>
+
+        <p class="launcher__status" id="statusHint">Preparando reproductor...</p>
+      </header>
+    </div>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
