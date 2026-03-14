@@ -5,6 +5,7 @@ const path = require('path');
 async function build() {
   const projectRoot = path.resolve(__dirname, '..');
   const distDir = path.join(projectRoot, 'dist');
+  const iconPath = path.join(projectRoot, 'assets', 'videoup.ico');
 
   fs.mkdirSync(distDir, { recursive: true });
 
@@ -17,6 +18,7 @@ async function build() {
     overwrite: true,
     asar: true,
     prune: true,
+    icon: iconPath,
     executableName: 'VideoUp',
     ignore: [
       /^\/dist($|\/)/,

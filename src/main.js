@@ -727,6 +727,7 @@ function createMainWindow() {
     minHeight: 220,
     frame: true,
     title: APP_NAME,
+    icon: path.join(__dirname, '..', 'assets', 'videoup.ico'),
     backgroundColor: '#020617',
     autoHideMenuBar: true,
     alwaysOnTop: false,
