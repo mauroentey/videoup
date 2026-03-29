@@ -1,0 +1,28 @@
+{
+  "name": "videoup",
+  "productName": "VideoUp",
+  "version": "0.1.0",
+  "description": "Launcher Electron para abrir reproductores de streaming en una ventana siempre visible.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "pack:win": "node scripts/build-win.js",
+    "dist:win": "node scripts/build-win.js"
+  },
+  "keywords": [
+    "electron",
+    "browser",
+    "streaming",
+    "videoup",
+    "drm",
+    "windows"
+  ],
+  "author": "Mauro (https://digitalmauro.com)",
+  "homepage": "https://entey.net",
+  "license": "MIT",
+  "devDependencies": {
+    "@electron/packager": "^18.4.4",
+    "electron": "^41.0.0"
+  }
+}
